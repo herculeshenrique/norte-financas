@@ -35,7 +35,7 @@ jobs:
         run: |
           rm -rf _site
           mkdir -p _site
-          unzip -q site.zip -d _site
+          unzip -q norte-financas-site.zip -d _site
 
       - name: Atualizar cotacoes e ofertas publicas
         run: python _site/tools/atualizar_dados.py --out-dir _site
